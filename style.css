@@ -1,0 +1,20 @@
+*{
+    padding: 0px; margin: 0px; box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+h1{
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.carousel-item img{
+width: 100px;
+height: 80vh;
+}
+.card-body img{
+  min-width: 50%;
+  max-width: 200px;
+}
